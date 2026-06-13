@@ -1,32 +1,4 @@
-    <!-- Footer Start -->
-    <footer class="main-footer">
-        <!-- Let's Work Together start -->
-        <div class="footer-work-together">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-12">
-                        <div class="work-together-box">
-                            <!-- Work Together Content Start -->
-                            <div class="work-together-content">
-                                <h3>Let's Collaborate</h3>
-                                <h2>Let's Work Together</h2>
-                            </div>
-                            <!-- Work Together Content End -->
 
-                            <!-- Work Together Btn Start -->
-                            <div class="work-together-btn">
-                                <a href="#">
-                                    <img src="images/arrow-dark.svg" alt="">
-                                    <span>Get in Touch</span>
-                                </a>
-                            </div>
-                            <!-- Work Together Btn End -->
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- Let's Work Together end -->
 
         <!-- Footer Main Start -->
         <div class="footer-main">
@@ -35,7 +7,7 @@
                     <!-- Column 1: Logo and Text -->
                     <div class="col-lg-4">
                         <div class="footer-logo">
-                                <img src="images/logo.png" alt="R2Win Logo">
+                                <img src="images/logo.png" alt="R2Win Logo" style="max-height: 100px; width: auto;">
                             </div>
                             <!-- Footer Logo End -->
 
@@ -141,8 +113,7 @@
                                     <li><a href="qr-code-backed-gamification.php">QR Code Gamification</a></li>
                                     <li><a href="channel-partner-engagement.php">Channel Partner Engagement</a></li>
                                     <li><a href="retailrevive-pro.php">RetailRevive Pro</a></li>
-                                    <li><a href="#">Analytics & Reporting</a></li>
-                                    <li><a href="#">Copywriting Services</a></li>
+                                    
                                 </ul>
                             </div>
                             <!-- Footer Products List End -->
@@ -164,7 +135,7 @@
                                     <img src="images/icon-footer-contact-1.svg" alt="">
                                 </div>
                                 <div class="footer-contact-content">
-                                    <p><a href="tel:+919289210985">+91 92892 10985</a></p>
+                                    <p><a href="tel:+919793671444">+91 97936 71444</a></p>
                                     <p><a href="mailto:sales@r2win.com">sales@r2win.com</a></p>
                                 </div>
                             </div>
@@ -193,11 +164,9 @@
                             <div class="footer-menu">
                                 <ul>
                                     <li><a href="index.php">home</a></li>
-                                    <li><a href="#">about us</a></li>
-                                    <li><a href="#">services</a></li>
-                                    <li><a href="#">blog</a></li>
-                                    <li><a href="#">projects</a></li>
-                                    <li><a href="#">contact</a></li>
+                                    <li><a href="about.php">about us</a></li>
+                                    <li><a href="career.php">career</a></li>
+                                    <li><a href="contact.php">contact</a></li>
                                 </ul>
                             </div>
                             <!-- Footer Menu End -->
@@ -266,8 +235,9 @@
     <!-- Main Custom js file -->
     <script src="js/function.js"></script>
     
-    <!-- Hero Slider Custom Script -->
+    <!-- Hero Slider Custom Script (homepage only) -->
     <script>
+    if (document.querySelector('.hero .hero-image img')) {
     // Hero Slider Data
     const heroSlides = {
         1: {
@@ -298,10 +268,12 @@
         if (!slide) return;
 
         // Update title
-        document.querySelector('.section-title h3').textContent = slide.title;
+        const titleEl = document.querySelector('.hero .section-title h3');
+        if (titleEl) titleEl.textContent = slide.title;
         
         // Update main heading
-        document.querySelector('.section-title h1').innerHTML = slide.heading;
+        const headingEl = document.querySelector('.hero .section-title h1');
+        if (headingEl) headingEl.innerHTML = slide.heading;
         
         // Update description
         const descElement = document.querySelector('.hero-description');
@@ -333,6 +305,7 @@
     });
 
  // Hero Slider Data end
+    }
     </script>
     
    

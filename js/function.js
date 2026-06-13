@@ -5,8 +5,17 @@
 	var $body = $('body'); 
 
 	/* Preloader Effect */
-	$window.on('load', function(){
+	var preloaderHidden = false;
+	function hidePreloader(){
+		if (preloaderHidden) return;
+		preloaderHidden = true;
 		$(".preloader").fadeOut(600);
+	}
+	$window.on('load', hidePreloader);
+	// iOS Safari may never fire "load" when a video or external asset hangs
+	setTimeout(hidePreloader, 4000);
+	$(document).ready(function(){
+		setTimeout(hidePreloader, 1500);
 	});
 
 	/* Sticky Header */	
@@ -42,20 +51,22 @@
 	}
 
 	/* Hero Slider Layout JS */
-	const hero_slider_layout = new Swiper('.hero-slider-layout .swiper', {
-		effect: 'fade',
-		slidesPerView : 1,
-		speed: 1000,
-		spaceBetween: 0,
-		loop: true,
-		autoplay: {
-			delay: 4000,
-		},
-		pagination: {
-			el: '.hero-pagination',
-			clickable: true,
-		},
-	});
+	if ($('.hero-slider-layout .swiper').length) {
+		const hero_slider_layout = new Swiper('.hero-slider-layout .swiper', {
+			effect: 'fade',
+			slidesPerView : 1,
+			speed: 1000,
+			spaceBetween: 0,
+			loop: true,
+			autoplay: {
+				delay: 4000,
+			},
+			pagination: {
+				el: '.hero-pagination',
+				clickable: true,
+			},
+		});
+	}
 
 	/* testimonial Slider JS */
 	if ($('.testimonial-slider').length) {
@@ -303,6 +314,15 @@
 
 	/* Animated Wow Js */	
 	new WOW().init();
+
+	/* Refresh ScrollTrigger after iOS Safari viewport changes */
+	if (typeof ScrollTrigger !== 'undefined') {
+		$window.on('load orientationchange resize', function () {
+			setTimeout(function () {
+				ScrollTrigger.refresh();
+			}, 300);
+		});
+	}
 
 	/* Popup Video */
 	if ($('.popup-video').length) {

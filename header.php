@@ -6,11 +6,40 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-    <meta name="description" content="">
-    <meta name="keywords" content="">
-    <meta name="author" content="Awaiken">
+    <?php
+    // Dynamic Meta Tags based on current page
+    $page = basename($_SERVER['PHP_SELF'], '.php');
+    
+    $meta_titles = [
+        'index' => 'R2Win - Leading WhatsApp, SMS & Chatbot Automation Provider',
+        'about' => 'About R2Win – Leading WhatsApp, SMS & Chatbot Automation Provider',
+        'contact' => 'Contact R2Win – WhatsApp, SMS & Chatbot Solutions Provider',
+        'whatsapp-chat-bot' => 'WhatsApp Chat Bot - R2Win Digital Communication Solutions',
+        'qr-code-backed-gamification' => 'QR Code Backed Gamification - R2Win',
+        'channel-partner-engagement' => 'Channel Partner Engagement - R2Win',
+        'retailrevive-pro' => 'RetailRevive Pro - R2Win',
+        'career' => 'Careers at R2Win - Join Our Team'
+    ];
+    
+    $meta_descriptions = [
+        'index' => 'R2Win offers transactional WhatsApp, SMS, and custom chatbot solutions to automate customer interactions and enhance business communication.',
+        'about' => 'Learn more about R2Win, a trusted provider of transactional WhatsApp, SMS, and customized chatbot solutions designed to simplify customer communication and boost business automation.',
+        'contact' => 'Get in touch with R2Win for transactional WhatsApp, SMS, and custom chatbot solutions. Fast onboarding, scalable automation, and expert support.',
+        'whatsapp-chat-bot' => 'Engage customers on WhatsApp with R2Win\'s automated chat bot solutions for seamless customer communication.',
+        'qr-code-backed-gamification' => 'Revolutionary QR code gamification for lead generation and customer engagement.',
+        'channel-partner-engagement' => 'Streamline partner management with R2Win\'s channel partner engagement platform.',
+        'retailrevive-pro' => 'Revitalize retail customer relationships with comprehensive engagement solutions.',
+        'career' => 'Explore career opportunities at R2Win and join our innovative team.'
+    ];
+    
+    $title = isset($meta_titles[$page]) ? $meta_titles[$page] : 'R2Win - Digital Communication Solutions';
+    $description = isset($meta_descriptions[$page]) ? $meta_descriptions[$page] : 'R2Win provides advanced digital communication solutions for businesses.';
+    ?>
+    <meta name="description" content="<?php echo $description; ?>">
+    <meta name="keywords" content="WhatsApp Business API, SMS messaging, chatbot automation, transactional messaging, customer engagement, R2Win">
+    <meta name="author" content="R2Win">
     <!-- Page Title -->
-    <title>R2Win - Digital Communication Solutions</title>
+    <title><?php echo $title; ?></title>
     <!-- Favicon Icon -->
     <link rel="shortcut icon" type="image/x-icon" href="images/favicon.png">
     <!-- Google Fonts Css-->
@@ -56,7 +85,7 @@
                 <div class="container">
                     <!-- Logo Start -->
                     <a class="navbar-brand" href="./">
-                        <img src="images/logo.png" alt="Logo" class="img-fluid">
+                        <img src="images/logo.png" alt="Logo" class="img-fluid" style="max-width: 30%;">
                     </a>
                     <!-- Logo End -->
 
@@ -64,7 +93,7 @@
                     <div class="collapse navbar-collapse main-menu">
                         <div class="nav-menu-wrapper">
                             <ul class="navbar-nav mr-auto" id="menu">
-                                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                                <li class="nav-item"><a class="nav-link" href="index.php">Home</a></li>
                                 <!-- <li class="nav-item submenu"><a class="nav-link" href="./">Home</a>
                                     <ul>
                                         <li class="nav-item"><a class="nav-link" href="index.html">Home - Main</a></li>
@@ -125,7 +154,7 @@
                                             </div>
                                             <div class="header-contact-box-content">
                                                 <h3>phone</h3>
-                                                <p>+91 92892 10985</p>
+                                                <p>+91 97936 71444</p>
                                             </div>
                                         </div>
                                         <!-- Header Contact Box End -->
@@ -137,7 +166,7 @@
                                             </div>
                                             <div class="header-contact-box-content">
                                                 <h3>email</h3>
-                                                <p>sales@r2win.com</p>
+                                                <p>info@r2win.com</p>
                                             </div>
                                         </div>
                                         <!-- Header Contact Box End -->

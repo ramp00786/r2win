@@ -5,10 +5,8 @@
         <!-- Video Start -->
         <div class="hero-bg-video">
             <!-- Selfhosted Video Start -->
-            <!-- <video autoplay muted loop id="myVideo"><source src="images/hero-bg-video.mp4" type="video/mp4"></video> -->
-            <video autoplay muted loop id="myVideo">
-                <source src="https://demo.awaikenthemes.com/assets/videos/artistic-video.mp4" type="video/mp4">
-            </video>
+            <!-- External demo video was returning 403 and blocked page load on iOS Safari -->
+            <!-- <video autoplay muted loop playsinline webkit-playsinline id="myVideo"><source src="images/hero-bg-video.mp4" type="video/mp4"></video> -->
             <!-- Selfhosted Video End -->
 
             <!-- Youtube Video Start -->
@@ -83,42 +81,7 @@
     </div>
     <!-- Hero Section End-->
 
-    <!-- Scrolling Ticker Section Start -->
-    <div class="our-scrolling-ticker">
-        <!-- Scrolling Ticker Start -->
-        <div class="scrolling-ticker-box">
-            <div class="scrolling-content">
-                <span><img src="images/client-logo-1.svg" alt=""></span>
-                <span><img src="images/client-logo-2.svg" alt=""></span>
-                <span><img src="images/client-logo-3.svg" alt=""></span>
-                <span><img src="images/client-logo-4.svg" alt=""></span>
-                <span><img src="images/client-logo-5.svg" alt=""></span>
-                <span><img src="images/client-logo-6.svg" alt=""></span>
-                <span><img src="images/client-logo-1.svg" alt=""></span>
-                <span><img src="images/client-logo-2.svg" alt=""></span>
-                <span><img src="images/client-logo-3.svg" alt=""></span>
-                <span><img src="images/client-logo-4.svg" alt=""></span>
-                <span><img src="images/client-logo-5.svg" alt=""></span>
-                <span><img src="images/client-logo-6.svg" alt=""></span>
-            </div>
-
-            <div class="scrolling-content">
-                <span><img src="images/client-logo-1.svg" alt=""></span>
-                <span><img src="images/client-logo-2.svg" alt=""></span>
-                <span><img src="images/client-logo-3.svg" alt=""></span>
-                <span><img src="images/client-logo-4.svg" alt=""></span>
-                <span><img src="images/client-logo-5.svg" alt=""></span>
-                <span><img src="images/client-logo-6.svg" alt=""></span>
-                <span><img src="images/client-logo-1.svg" alt=""></span>
-                <span><img src="images/client-logo-2.svg" alt=""></span>
-                <span><img src="images/client-logo-3.svg" alt=""></span>
-                <span><img src="images/client-logo-4.svg" alt=""></span>
-                <span><img src="images/client-logo-5.svg" alt=""></span>
-                <span><img src="images/client-logo-6.svg" alt=""></span>
-            </div>
-        </div>
-    </div>
-    <!-- Scrolling Ticker Section End -->
+ 
 
     <!-- About Us Section Start -->
     <div class="about-us">
@@ -659,59 +622,6 @@
     </div>
     <!-- Customer Journey Section End -->
 
-    <!-- Intro Video Section Start -->
-    <div class="intro-video parallaxie">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-12">
-                    <!-- Intro Video Image Start -->
-                    <div class="intro-video-box">
-                        <!-- Intro Image Start -->
-                        <div class="intro-video-image">
-                            <figure>
-                                <img src="images/dwn/youtube-bg.png" alt="">
-                            </figure>
-                        </div>
-                        <!-- Intro Image End -->
-
-                        <!-- Intro Image Header Start -->
-                        <div class="intro-video-header">
-                            <!-- Section Title Start -->
-                            <div class="section-title">
-                                <h3 class="wow fadeInUp">video showcase</h3>
-                                <h2 class="text-anime-style-2" data-cursor="-opaque">Experience R2Win's digital communication
-                                    <span>solutions</span>
-                                </h2>
-                            </div>
-                            <!-- Section Title End -->
-
-                            <!-- Video Play Button Start -->
-                            <div class="video-play-button">
-                                <a href="https://www.youtube.com/watch?v=esVTMrj2pHE" class="popup-video"
-                                    data-cursor-text="Play">
-                                    <i class="fa-solid fa-play"></i>
-                                </a>
-                            </div>
-                            <!-- Video Play Button End -->
-                        </div>
-                        <!-- Intro Image Header End -->
-
-                        <!-- Intro Video List Start -->
-                        <div class="intro-video-list wow fadeInUp" data-wow-delay="0.2s">
-                            <ul>
-                                <li>WhatsApp Business API Success Stories</li>
-                                <li>Digital Communication Transformation</li>
-                                <li>Customer Engagement Solutions</li>
-                            </ul>
-                        </div>
-                        <!-- Intro Video List End -->
-                    </div>
-                    <!-- Intro Video Btn End -->
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Intro Video Section End -->
 
     <!-- Fun Facts Section Start -->
     <div class="fun-facts">
@@ -1026,145 +936,6 @@
 
   
 
-    <!-- Our Testimonials Section Start -->
-    <div class="our-testimonials">
-        <div class="container">
-            <div class="row section-row align-items-center">
-                <div class="col-lg-8">
-                    <!-- Section Title Start -->
-                    <div class="section-title">
-                        <h3 class="wow fadeInUp">client testimonials</h3>
-                        <h2 class="text-anime-style-2" data-cursor="-opaque">Success stories from our <span>valued clients</span></h2>
-                    </div>
-                    <!-- Section Title End -->
-                </div>
-
-                <div class="col-lg-4">
-                    <!-- Section Button Start -->
-                    <div class="section-btn wow fadeInUp" data-wow-delay="0.2s">
-                        <a href="#" class="btn-default">contact us</a>
-                    </div>
-                    <!-- Section Button End -->
-                </div>
-            </div>
-
-            <div class="row">
-                <div class="col-lg-12">
-                    <!-- Testimonial Slider Start -->
-                    <div class="testimonial-slider">
-                        <div class="swiper">
-                            <div class="swiper-wrapper" data-cursor-text="Drag">
-                                <!-- Testimonial Slide Start -->
-                                <div class="swiper-slide">
-                                    <div class="testimonial-item">
-                                        <div class="testimonial-header">
-                                            <div class="testimonial-rating">
-                                                <i class="fa-solid fa-star"></i>
-                                                <i class="fa-solid fa-star"></i>
-                                                <i class="fa-solid fa-star"></i>
-                                                <i class="fa-solid fa-star"></i>
-                                                <i class="fa-solid fa-star"></i>
-                                            </div>
-                                            <div class="testimonial-rating-conuter">
-                                                <p><span class="counter">5.0</span></p>
-                                            </div>
-                                        </div>
-                                        <div class="testimonial-content">
-                                            <h3>Outstanding WhatsApp API Integration!</h3>
-                                            <p>R2Win's WhatsApp Business API solution revolutionized our customer communication. We saw a 40% increase in customer engagement and 25% faster response times. Their BI-backed analytics helped us understand our customers better than ever before.</p>
-                                        </div>
-                                        <div class="testimonial-body">
-                                            <div class="author-image">
-                                                <figure class="image-anime">
-                                                    <img src="images/author-1.jpg" alt="">
-                                                </figure>
-                                            </div>
-                                            <div class="author-content">
-                                                <h3>Rajesh Kumar</h3>
-                                                <p>CEO, Tech Solutions Ltd</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Testimonial Slide End -->
-
-                                <!-- Testimonial Slide Start -->
-                                <div class="swiper-slide">
-                                    <div class="testimonial-item">
-                                        <div class="testimonial-header">
-                                            <div class="testimonial-rating">
-                                                <i class="fa-solid fa-star"></i>
-                                                <i class="fa-solid fa-star"></i>
-                                                <i class="fa-solid fa-star"></i>
-                                                <i class="fa-solid fa-star"></i>
-                                                <i class="fa-solid fa-star"></i>
-                                            </div>
-                                            <div class="testimonial-rating-conuter">
-                                                <p><span class="counter">5.0</span></p>
-                                            </div>
-                                        </div>
-                                        <div class="testimonial-content">
-                                            <h3>Game-changing QR Code Campaign!</h3>
-                                            <p>The QR Code Gamification solution from R2Win transformed our marketing approach. We generated 300% more qualified leads and our customer engagement scores skyrocketed. The reward-based system kept our audience coming back for more!</p>
-                                        </div>
-                                        <div class="testimonial-body">
-                                            <div class="author-image">
-                                                <figure class="image-anime">
-                                                    <img src="images/author-2.jpg" alt="">
-                                                </figure>
-                                            </div>
-                                            <div class="author-content">
-                                                <h3>Priya Sharma</h3>
-                                                <p>Marketing Director, RetailMax</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Testimonial Slide End -->
-
-                                <!-- Testimonial Slide Start -->
-                                <div class="swiper-slide">
-                                    <div class="testimonial-item">
-                                        <div class="testimonial-header">
-                                            <div class="testimonial-rating">
-                                                <i class="fa-solid fa-star"></i>
-                                                <i class="fa-solid fa-star"></i>
-                                                <i class="fa-solid fa-star"></i>
-                                                <i class="fa-solid fa-star"></i>
-                                                <i class="fa-solid fa-star"></i>
-                                            </div>
-                                            <div class="testimonial-rating-conuter">
-                                                <p><span class="counter">5.0</span></p>
-                                            </div>
-                                        </div>
-                                        <div class="testimonial-content">
-                                            <h3>Exceptional Partner Management!</h3>
-                                            <p>R2Win's Channel Partner Engagement platform streamlined our partner network management completely. The reward-based system and automated information collection increased our partner satisfaction by 60% while reducing manual work by 80%.</p>
-                                        </div>
-                                        <div class="testimonial-body">
-                                            <div class="author-image">
-                                                <figure class="image-anime">
-                                                    <img src="images/author-3.jpg" alt="">
-                                                </figure>
-                                            </div>
-                                            <div class="author-content">
-                                                <h3>Amit Patel</h3>
-                                                <p>Head of Partnerships, GlobalTech</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Testimonial Slide End -->
-                            </div>
-                            <div class="testimonial-pagination"></div>
-                        </div>
-                    </div>
-                    <!-- Testimonial Slider End -->
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Our Testimonials Section End -->
 
     <!-- Our Faqs Section Start -->
     <div class="our-faqs">
@@ -1273,7 +1044,7 @@
                                 <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="heading4"
                                     data-bs-parent="#faqaccordion">
                                     <div class="accordion-body">
-                                        <p>Getting started is easy! Contact our team through our website or call +91 92892 10985. We offer free consultations to understand your business needs and recommend the best digital communication solutions. Our dedicated support team will guide you through implementation, template approval, and campaign execution for optimal results.</p>
+                                        <p>Getting started is easy! Contact our team through our website or call +91 97936 71444. We offer free consultations to understand your business needs and recommend the best digital communication solutions. Our dedicated support team will guide you through implementation, template approval, and campaign execution for optimal results.</p>
                                     </div>
                                 </div>
                             </div>

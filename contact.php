@@ -22,42 +22,7 @@
     </div>
     <!-- Page Header End -->
 
-    <!-- Scrolling Ticker Section Start -->
-    <div class="our-scrolling-ticker subpages-scrolling-ticker">
-        <!-- Scrolling Ticker Start -->
-        <div class="scrolling-ticker-box">
-            <div class="scrolling-content">
-                <span><img src="images/client-logo-1.svg" alt=""></span>
-                <span><img src="images/client-logo-2.svg" alt=""></span>
-                <span><img src="images/client-logo-3.svg" alt=""></span>
-                <span><img src="images/client-logo-4.svg" alt=""></span>
-                <span><img src="images/client-logo-5.svg" alt=""></span>
-                <span><img src="images/client-logo-6.svg" alt=""></span>
-                <span><img src="images/client-logo-1.svg" alt=""></span>
-                <span><img src="images/client-logo-2.svg" alt=""></span>
-                <span><img src="images/client-logo-3.svg" alt=""></span>
-                <span><img src="images/client-logo-4.svg" alt=""></span>
-                <span><img src="images/client-logo-5.svg" alt=""></span>
-                <span><img src="images/client-logo-6.svg" alt=""></span>
-            </div>
 
-            <div class="scrolling-content">
-                <span><img src="images/client-logo-1.svg" alt=""></span>
-                <span><img src="images/client-logo-2.svg" alt=""></span>
-                <span><img src="images/client-logo-3.svg" alt=""></span>
-                <span><img src="images/client-logo-4.svg" alt=""></span>
-                <span><img src="images/client-logo-5.svg" alt=""></span>
-                <span><img src="images/client-logo-6.svg" alt=""></span>
-                <span><img src="images/client-logo-1.svg" alt=""></span>
-                <span><img src="images/client-logo-2.svg" alt=""></span>
-                <span><img src="images/client-logo-3.svg" alt=""></span>
-                <span><img src="images/client-logo-4.svg" alt=""></span>
-                <span><img src="images/client-logo-5.svg" alt=""></span>
-                <span><img src="images/client-logo-6.svg" alt=""></span>
-            </div>
-        </div>
-    </div>
-    <!-- Scrolling Ticker Section End -->
 
     <!-- Contact Info Section Start -->
     <div class="about-us">
@@ -67,7 +32,8 @@
                     <!-- Section Title Start -->
                     <div class="section-title">
                         <h3 class="wow fadeInUp">get in touch</h3>
-                        <h2 class="text-anime-style-2" data-cursor="-opaque">If need any info please <span>contact us!</span></h2>
+                        <h2 class="text-anime-style-2" data-cursor="-opaque">We'd love to <span>hear from you!</span></h2>
+                        <p class="wow fadeInUp" data-wow-delay="0.2s">Whether you have a question, need a custom solution, or want to get started with automated messaging — we're here to help.</p>
                     </div>
                     <!-- Section Title End -->
                 </div>
@@ -75,7 +41,7 @@
                 <div class="col-lg-4">
                     <!-- Section Button Start -->
                     <div class="section-btn wow fadeInUp" data-wow-delay="0.2s">
-                        <a href="tel:+919289210985" class="btn-default">call now</a>
+                        <a href="tel:+919793671444" class="btn-default">call now</a>
                     </div>
                     <!-- Section Button End -->
                 </div>
@@ -104,7 +70,7 @@
                                 <img src="images/icon-phone-accent.svg" alt="" style="width: 60px; height: 60px;">
                             </div>
                             <h3>Call for Help</h3>
-                            <p><a href="tel:+919289210985" style="color: #fff; text-decoration: none;">+91 92892 10985</a></p>
+                            <p><a href="tel:+919793671444" style="color: #fff; text-decoration: none;">+91 97936 71444</a></p>
                             <p style="font-size: 14px; color: #666; margin-top: 10px;">For any inquiries relating to our Digital Communication Solutions</p>
                         </div>
                     </div>
@@ -119,8 +85,8 @@
                                 <img src="images/icon-mail-accent.svg" alt="" style="width: 60px; height: 60px;">
                             </div>
                             <h3>Mail for Information</h3>
-                            <p><a href="mailto:sales@r2win.com" style="color: #fff; text-decoration: none;">sales@r2win.com</a></p>
-                            <p style="font-size: 14px; color: #666; margin-top: 10px;">Get detailed information about our services and solutions</p>
+                            <p><a href="mailto:info@r2win.com" style="color: #fff; text-decoration: none;">info@r2win.com</a></p>
+                            <p style="font-size: 14px; color: #666; margin-top: 10px;">Get detailed information about our messaging and chatbot solutions</p>
                         </div>
                     </div>
                     <!-- Contact Info Item End -->
@@ -389,99 +355,6 @@
     </div>
     <!-- Business Hours & Contact Details Section End -->
 
-    <!-- Company Values Section Start -->
-    <div class="our-benefit">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-6">
-                    <!-- Company Values Content Start -->
-                    <div class="our-benefit-content">
-                        <!-- Company Values Image Start -->
-                        <div class="our-benefit-img">
-                            <figure class="image-anime reveal">
-                                <img src="images/contact/2.jpg" alt="">
-                            </figure>
-                        </div>
-                        <!-- Company Values Image End -->
 
-                        <!-- Section Title Start -->
-                        <div class="section-title">
-                            <h3 class="wow fadeInUp">our values</h3>
-                            <h2 class="text-anime-style-2" data-cursor="-opaque">Why choose <span>R2Win</span></h2>
-                        </div>
-                        <!-- Section Title End -->
-
-                        <!-- Values CTA Start -->
-                        <div class="our-benefit-btn wow fadeInUp" data-wow-delay="0.2s">
-                            <a href="about.php" class="btn-default">learn more</a>
-                        </div>
-                        <!-- Values CTA End -->
-                    </div>
-                    <!-- Company Values Content End -->
-                </div>
-
-                <div class="col-lg-6">
-                    <!-- Company Values List Start -->
-                    <div class="our-benefit-list wow fadeInUp">
-                        <!-- Value Item Start -->
-                        <div class="our-benefit-item">
-                            <div class="icon-box">
-                                <img src="images/icon-our-benefit-1.svg" alt="">
-                            </div>
-                            <div class="benefit-item-content">
-                                <h3>High Reliability</h3>
-                                <p>We deliver consistent, dependable digital communication solutions with 99.9% uptime guarantee.</p>
-                            </div>
-                        </div>
-                        <!-- Value Item End -->
-
-                        <!-- Value Item Start -->
-                        <div class="our-benefit-item">
-                            <div class="icon-box">
-                                <img src="images/icon-our-benefit-2.svg" alt="">
-                            </div>
-                            <div class="benefit-item-content">
-                                <h3>Complete Transparency</h3>
-                                <p>Clear pricing, open communication, and detailed reporting for all our services and campaigns.</p>
-                            </div>
-                        </div>
-                        <!-- Value Item End -->
-
-                        <!-- Value Item Start -->
-                        <div class="our-benefit-item">
-                            <div class="icon-box">
-                                <img src="images/icon-our-benefit-3.svg" alt="">
-                            </div>
-                            <div class="benefit-item-content">
-                                <h3>Cutting-Edge Technology</h3>
-                                <p>Next-generation network infrastructure delivering the highest level of efficiency and performance.</p>
-                            </div>
-                        </div>
-                        <!-- Value Item End -->
-
-                        <!-- Value Item Start -->
-                        <div class="our-benefit-item">
-                            <div class="icon-box">
-                                <img src="images/icon-our-benefit-4.svg" alt="">
-                            </div>
-                            <div class="benefit-item-content">
-                                <h3>Quality & Flexibility</h3>
-                                <p>Customizable solutions that adapt to your business needs with uncompromising quality standards.</p>
-                            </div>
-                        </div>
-                        <!-- Value Item End -->
-                    </div>
-                    <!-- Company Values List End -->
-
-                    <!-- Company Values Footer Start -->
-                    <div class="our-benefit-footer wow fadeInUp" data-wow-delay="0.2s">
-                        <p>Ready to transform your business communication? <a href="tel:+919289210985">Call Us Now</a></p>
-                    </div>
-                    <!-- Company Values Footer End -->
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Company Values Section End -->
 
 <?php include 'footer.php'; ?>

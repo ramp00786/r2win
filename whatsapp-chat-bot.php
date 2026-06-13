@@ -23,42 +23,7 @@
     </div>
     <!-- Page Header End -->
 
-    <!-- Scrolling Ticker Section Start -->
-    <div class="our-scrolling-ticker subpages-scrolling-ticker">
-        <!-- Scrolling Ticker Start -->
-        <div class="scrolling-ticker-box">
-            <div class="scrolling-content">
-                <span><img src="images/client-logo-1.svg" alt=""></span>
-                <span><img src="images/client-logo-2.svg" alt=""></span>
-                <span><img src="images/client-logo-3.svg" alt=""></span>
-                <span><img src="images/client-logo-4.svg" alt=""></span>
-                <span><img src="images/client-logo-5.svg" alt=""></span>
-                <span><img src="images/client-logo-6.svg" alt=""></span>
-                <span><img src="images/client-logo-1.svg" alt=""></span>
-                <span><img src="images/client-logo-2.svg" alt=""></span>
-                <span><img src="images/client-logo-3.svg" alt=""></span>
-                <span><img src="images/client-logo-4.svg" alt=""></span>
-                <span><img src="images/client-logo-5.svg" alt=""></span>
-                <span><img src="images/client-logo-6.svg" alt=""></span>
-            </div>
 
-            <div class="scrolling-content">
-                <span><img src="images/client-logo-1.svg" alt=""></span>
-                <span><img src="images/client-logo-2.svg" alt=""></span>
-                <span><img src="images/client-logo-3.svg" alt=""></span>
-                <span><img src="images/client-logo-4.svg" alt=""></span>
-                <span><img src="images/client-logo-5.svg" alt=""></span>
-                <span><img src="images/client-logo-6.svg" alt=""></span>
-                <span><img src="images/client-logo-1.svg" alt=""></span>
-                <span><img src="images/client-logo-2.svg" alt=""></span>
-                <span><img src="images/client-logo-3.svg" alt=""></span>
-                <span><img src="images/client-logo-4.svg" alt=""></span>
-                <span><img src="images/client-logo-5.svg" alt=""></span>
-                <span><img src="images/client-logo-6.svg" alt=""></span>
-            </div>
-        </div>
-    </div>
-    <!-- Scrolling Ticker Section End -->
 
     <!-- Page Project Single Start -->
     <div class="page-project-single">
@@ -445,7 +410,7 @@
 
                             <!-- CTA Contact Button Start -->
                             <div class="cta-contact-btn">
-                                <a href="tel:+919289210985"><img src="images/icon-sidebar-cta-phone.svg" alt=""> +91 92892 10985</a>
+                                <a href="tel:+919793671444"><img src="images/icon-sidebar-cta-phone.svg" alt=""> +91 97936 71444</a>
                             </div>
                             <!-- CTA Contact Button End -->
                         </div>
